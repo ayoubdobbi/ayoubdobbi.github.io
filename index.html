@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayoub Dobbi | AI Engineer & Data Analyst</title>
+<meta name="description" content="Ayoub Dobbi – AI Engineer and Data Analyst. Dashboards, Python automation and data cleaning.">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5b6675;--line:#dde2e9;--accent:#0f766e;--accent-ink:#fff;--accent-soft:#e1f2f0;--glow:rgba(15,118,110,.14);color-scheme:light}
+:root[data-theme="dark"]{--bg:#12171d;--surface:#1a2129;--text:#e6eaf0;--muted:#9aa5b4;--line:#2a333e;--accent:#4fd1c0;--accent-ink:#0b1a18;--accent-soft:#16312e;--glow:rgba(79,209,192,.13);color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.8;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+section{padding:76px 0;border-top:1px solid var(--line)}
+h2{font-size:1.8rem;font-weight:700;margin-bottom:30px;line-height:1.3}
+h2::after{content:"";display:block;width:44px;height:3px;background:var(--accent);border-radius:3px;margin-top:10px}
+h3{font-size:1.15rem;font-weight:600;line-height:1.4}
+p{max-width:64ch}.muted{color:var(--muted)}
+#prog{position:fixed;top:0;inset-inline-start:0;height:3px;width:0;background:var(--accent);z-index:30}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.brand{font-weight:700;text-decoration:none}
+nav{display:flex;gap:6px;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted);padding:4px 12px;border-radius:999px;transition:.2s}
+nav a:hover{color:var(--text)}nav a.on{color:var(--accent);background:var(--accent-soft)}
+.tools{display:flex;gap:8px}
+.tools button{font:inherit;font-size:.85rem;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:4px 12px;cursor:pointer;min-height:36px;transition:.2s}
+.tools button:hover{border-color:var(--accent)}
+@media(max-width:860px){nav{display:none}}
+.hero{border-top:0;padding:88px 0 80px;background:radial-gradient(700px 320px at 85% 0%,var(--glow),transparent),radial-gradient(600px 300px at 0% 100%,var(--glow),transparent)}
+.hero-grid{display:grid;grid-template-columns:1fr 220px;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,6vw,3.5rem);line-height:1.2;font-weight:700;margin-bottom:8px}
+.role{font-size:1.3rem;color:var(--accent);font-weight:600}
+.uni{color:var(--muted);font-size:.97rem;margin:2px 0 18px}
+.hero p{color:var(--muted);margin-bottom:28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:.97rem;padding:10px 24px;border-radius:10px;border:1px solid var(--accent);min-height:44px;transition:transform .2s,filter .2s}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}.btn.ghost{color:var(--accent)}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.photo{width:220px;height:220px;border-radius:50%;border:3px solid var(--accent);padding:5px;background:var(--surface);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr}.photo{order:-1;width:150px;height:150px}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;margin-bottom:22px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 10px 28px var(--glow)}
+.card img{width:100%;border-radius:10px;border:1px solid var(--line);margin:14px 0 6px;display:block}
+.facts dt{font-weight:600;font-size:.95rem;margin-top:8px}.facts dd{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.tag{font-size:.85rem;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 12px}
+.link{display:inline-block;margin-top:10px;color:var(--accent);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cols .card{margin:0}.cols p{color:var(--muted);font-size:.97rem}
+.sk-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.sk-grid .card{margin:0}
+.sk-grid h3{margin-bottom:14px}
+.sk{margin-bottom:14px}.sk-top{display:flex;justify-content:space-between;font-size:.95rem}
+.sk-top small{color:var(--muted)}
+.track{height:7px;background:var(--accent-soft);border-radius:9px;overflow:hidden;margin-top:5px}
+.fill{height:100%;width:0;background:var(--accent);border-radius:9px;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.langs{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:22px;color:var(--muted)}.langs b{color:var(--text)}
+.cert{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.cert small{display:block;color:var(--muted)}
+.cert a{color:var(--accent);font-weight:600;font-size:.92rem}
+.status{font-size:.85rem;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 10px;white-space:nowrap}
+@media(max-width:760px){.cols,.sk-grid{grid-template-columns:1fr}}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:.95rem;display:grid;gap:6px}
+input,textarea{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;width:100%}
+input:focus,textarea:focus{border-color:var(--accent);outline:none}
+textarea{min-height:130px;resize:vertical}
+form .btn{border:0;cursor:pointer;font:inherit;font-weight:600;justify-self:start}
+#formMsg{font-size:.95rem;min-height:1.4em}
+.links{list-style:none;display:grid;gap:12px;justify-items:start}
+.links a{text-decoration:none;font-weight:500;border-bottom:1px solid var(--line);transition:.2s}
+.links a:hover{color:var(--accent);border-color:var(--accent)}
+@media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.9rem}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header><div class="wrap bar">
+  <a class="brand" href="#top">Ayoub Dobbi</a>
+  <nav>
+    <a href="#about" data-i="nav_about"></a><a href="#projects" data-i="nav_projects"></a><a href="#services" data-i="nav_services"></a>
+    <a href="#skills" data-i="nav_skills"></a><a href="#certs" data-i="nav_certs"></a><a href="#contact" data-i="nav_contact"></a>
+  </nav>
+  <div class="tools"><button id="langBtn" type="button" aria-label="Language"></button><button id="themeBtn" type="button"></button></div>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <h1 data-i="name"></h1>
+    <div class="role">AI Engineer | Data Analyst</div>
+    <div class="uni" data-i="uni"></div>
+    <p data-i="hero_text"></p>
+    <div class="btns"><a class="btn primary" href="#contact" data-i="cta_hire"></a><a class="btn ghost" href="cv.pdf" download data-i="cta_cv"></a></div>
+  </div>
+  <div class="photo"><img src="photo.jpg" alt="Ayoub Dobbi"></div>
+</div></section>
+
+<section id="about"><div class="wrap rv">
+  <h2 data-i="about_h"></h2>
+  <p data-i="about_p1"></p><p style="margin-top:14px" data-i="about_p2"></p>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2 class="rv" data-i="proj_h"></h2>
+
+  <article class="card rv">
+    <h3>Sanitoral Dashboard</h3>
+    <div class="tags"><span class="tag">Power BI</span><span class="tag">Power Query</span><span class="tag">DAX</span><span class="tag">SQLite</span><span class="tag">Star Schema</span></div>
+    <dl class="facts">
+      <dt data-i="lbl_problem"></dt><dd data-i="p1_prob"></dd>
+      <dt data-i="lbl_solution"></dt><dd data-i="p1_sol"></dd>
+      <dt data-i="lbl_kpi"></dt><dd data-i="p1_kpi"></dd>
+    </dl>
+    <a href="images/powerbi-overview.png" target="_blank" rel="noopener"><img src="images/powerbi-overview.png" alt="Sanitoral Performance Overview dashboard" loading="lazy"></a>
+    <a class="link" href="https://github.com/ayoubdobbi/Sanitoral-Dashboard" target="_blank" rel="noopener" data-i="lbl_github"></a>
+  </article>
+
+  <article class="card rv">
+    <h3 data-i="p2_t"></h3>
+    <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span></div>
+    <dl class="facts">
+      <dt data-i="lbl_problem"></dt><dd data-i="p2_prob"></dd>
+      <dt data-i="lbl_solution"></dt><dd data-i="p2_sol"></dd>
+    </dl>
+    <a class="link" href="https://github.com/ayoubdobbi/student-performance-analysis" target="_blank" rel="noopener" data-i="lbl_github"></a>
+  </article>
+
+  <article class="card rv">
+    <h3 data-i="p3_t"></h3>
+    <div class="tags"><span class="tag">Python</span></div>
+    <p class="muted" data-i="p3_d"></p>
+    <a class="link" href="https://github.com/ayoubdobbi/student-managment-system" target="_blank" rel="noopener" data-i="lbl_github"></a>
+  </article>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <h2 class="rv" data-i="serv_h"></h2>
+  <div class="cols">
+    <div class="card rv"><h3 data-i="s1_t"></h3><p data-i="s1_p"></p></div>
+    <div class="card rv"><h3 data-i="s2_t"></h3><p data-i="s2_p"></p></div>
+    <div class="card rv"><h3 data-i="s3_t"></h3><p data-i="s3_p"></p></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2 class="rv" data-i="skills_h"></h2>
+  <div class="sk-grid" id="skGrid"></div>
+  <div class="langs rv"><span><b data-i="l_ar"></b></span><span><b data-i="l_en"></b></span><span><b data-i="l_fr"></b></span></div>
+</div></section>
+
+<section id="certs"><div class="wrap">
+  <h2 class="rv" data-i="cert_h"></h2>
+  <div class="card cert rv">
+    <div><strong>SQL and Relational Databases 101</strong><small>Cognitive Class · IBM Skills Network · 2026</small>
+    <a href="https://courses.cognitiveclass.ai/certificates/f48a923c32134387a121e6a14d872f38" target="_blank" rel="noopener" data-i="verify"></a></div>
+    <span class="status" data-i="st_done"></span>
+  </div>
+  <div class="card cert rv">
+    <div><strong>Business Analytics with Excel</strong><small>Simplilearn</small></div>
+    <span class="status" data-i="st_done"></span>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap rv">
+  <h2 data-i="contact_h"></h2>
+  <div class="contact-grid">
+    <form id="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <label><span data-i="f_name"></span><input name="name" required autocomplete="name"></label>
+      <label><span data-i="f_email"></span><input name="email" type="email" required autocomplete="email" dir="ltr"></label>
+      <label><span data-i="f_msg"></span><textarea name="message" required></textarea></label>
+      <button class="btn primary" type="submit" id="sendBtn"></button>
+      <div id="formMsg" role="status"></div>
+    </form>
+    <ul class="links" dir="ltr">
+      <li><a href="mailto:dobiayoub2@gmail.com">dobiayoub2@gmail.com</a></li>
+      <li><a href="https://linkedin.com/in/ayoub-dobbi-799291415" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/ayoubdobbi" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://wa.me/213652239595" target="_blank" rel="noopener">WhatsApp</a></li>
+    </ul>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="yr"></span> Ayoub Dobbi</div></footer>
+
+<script>
+const L={b:{ar:"مبتدئ",en:"Beginner",w:35},m:{ar:"متوسط",en:"Intermediate",w:65},a:{ar:"متقدم",en:"Advanced",w:90}};
+const SK=[
+ {g:{ar:"تحليل البيانات",en:"Data analysis"},s:[["Pandas","m"],["NumPy","m"],["Matplotlib","m"],["Power BI","m"],[{ar:"تنظيف البيانات",en:"Data cleaning"},"m"],["Excel","b"]]},
+ {g:{ar:"البرمجة",en:"Programming"},s:[["Python","m"],["JavaScript","m"],["HTML / CSS","m"],["C","m"]]},
+ {g:{ar:"قواعد البيانات",en:"Databases"},s:[["SQL",'a']]},
+ {g:{ar:"الذكاء الاصطناعي",en:"Artificial intelligence"},s:[[{ar:"التعلم الآلي",en:"Machine Learning"},"b"]]}
+];
+const T={ar:{
+nav_about:"نبذة",nav_projects:"المشاريع",nav_services:"الخدمات",nav_skills:"المهارات",nav_certs:"الشهادات",nav_contact:"تواصل",
+name:"أيوب دبّي",uni:"هندسة الحاسوب (ذكاء اصطناعي) · جامعة قاصدي مرباح، ورقلة",
+hero_text:"أحوّل البيانات الخام إلى تقارير ولوحات معلومات واضحة تساعدك على اتخاذ القرار، بـ Python وPower BI.",
+cta_hire:"اطلب خدمة",cta_cv:"تحميل السيرة الذاتية",
+about_h:"نبذة عني",
+about_p1:"طالب هندسة حاسوب، تخصص ذكاء اصطناعي، في جامعة قاصدي مرباح بورقلة. أعمل على معالجة البيانات وتحليلها وبناء لوحات المعلومات، ولديّ خبرة جيدة في البرمجة وقواعد البيانات.",
+about_p2:"أضيف مشاريعي الجديدة هنا أولاً بأول.",
+proj_h:"المشاريع",lbl_problem:"الهدف",lbl_solution:"ما أنجزته",lbl_kpi:"أبرز المؤشرات",lbl_github:"عرض على GitHub ←",
+p1_prob:"تحليل أداء مشاريع Sanitoral: التكاليف والميزانيات والمدد والمخرجات والتأخيرات.",
+p1_sol:"استوردت البيانات من SQLite ونظّمتها بـ Power Query في بنية نجمية من أربعة جداول مع جدول تواريخ، ثم بنيت لوحة من ثلاث صفحات: نظرة عامة، وتشخيص مفصّل، ومنهجية وتحديث.",
+p1_kpi:"104 مشاريع في 52 دولة. التكلفة الفعلية 60M مقابل ميزانية مخططة 56M (انحراف 7.29%)، و41.15% من المراحل متأخرة، ونسبة إنجاز المخرجات 89.51%.",
+p2_t:"تحليل أداء الطلاب",
+p2_prob:"استكشاف وتقييم الأداء الأكاديمي للطلاب.",
+p2_sol:"نظّفت البيانات بـ Pandas، وحذفت التكرار وعالجت القيم الناقصة، وحسبت المعدلات ونسب النجاح، وحلّلت الأداء حسب المادة، وعرضته برسوم Matplotlib.",
+p3_t:"نظام إدارة الطلاب",p3_d:"برنامج بسيط بلغة Python لإدارة بيانات الطلاب.",
+serv_h:"ما أقدّمه",
+s1_t:"تحليل البيانات ولوحات المعلومات",s1_p:"أحلّل بياناتك وأعرضها في تقارير ولوحات تفاعلية سهلة القراءة.",
+s2_t:"أتمتة بسكربتات Python",s2_p:"أكتب سكربتات تنجز المهام المتكررة وتوفّر وقتك.",
+s3_t:"تنظيف البيانات",s3_p:"أصلح الأخطاء والقيم الناقصة والتكرار لتصبح بياناتك جاهزة للتحليل.",
+skills_h:"المهارات",l_ar:"العربية: لغة أم",l_en:"الإنجليزية: احترافي",l_fr:"الفرنسية: أساسي",
+cert_h:"الشهادات",st_done:"مكتملة",verify:"التحقق من الشهادة ←",
+contact_h:"تواصل معي",f_name:"الاسم",f_email:"البريد الإلكتروني",f_msg:"الرسالة",f_send:"إرسال الرسالة",
+ok:"وصلت رسالتك، سأرد عليك قريباً.",err:"تعذّر الإرسال. حاول مرة أخرى أو راسلني على الإيميل.",th:{light:"داكن",dark:"فاتح"}},
+en:{
+nav_about:"About",nav_projects:"Projects",nav_services:"Services",nav_skills:"Skills",nav_certs:"Certificates",nav_contact:"Contact",
+name:"Ayoub Dobbi",uni:"Computer Science Engineering (AI) · Kasdi Merbah University, Ouargla",
+hero_text:"I turn raw data into clear reports and dashboards that support better decisions, using Python and Power BI.",
+cta_hire:"Hire me",cta_cv:"Download CV",
+about_h:"About me",
+about_p1:"Computer Science Engineering student specializing in Artificial Intelligence at Kasdi Merbah University, Ouargla. I work on data processing, analysis and dashboards, with solid programming and database skills.",
+about_p2:"I add new projects here as I finish them.",
+proj_h:"Projects",lbl_problem:"Goal",lbl_solution:"What I built",lbl_kpi:"Key figures",lbl_github:"View on GitHub →",
+p1_prob:"Analyze the performance of Sanitoral projects: costs, budgets, durations, deliverables and delays.",
+p1_sol:"Imported the data from SQLite and organized it with Power Query into a four-table star schema plus a date dimension, then built a three-page dashboard: overview, detailed diagnosis, and methodology and refresh.",
+p1_kpi:"104 projects across 52 countries. Actual cost 60M vs planned budget 56M (7.29% variance), 41.15% of phases delayed, and an 89.51% deliverable completion rate.",
+p2_t:"Student Performance Analysis",
+p2_prob:"Explore and evaluate student academic performance.",
+p2_sol:"Cleaned the data with Pandas, removed duplicates and handled missing values, calculated averages and pass rates, analyzed performance by subject, and visualized it with Matplotlib.",
+p3_t:"Student Management System",p3_d:"A simple Python program for managing student data.",
+serv_h:"What I offer",
+s1_t:"Data analysis and dashboards",s1_p:"I analyze your data and present it in reports and interactive dashboards that are easy to read.",
+s2_t:"Python automation",s2_p:"I write scripts that handle repetitive tasks and save your time.",
+s3_t:"Data cleaning",s3_p:"I fix errors, missing values and duplicates so your data is ready for analysis.",
+skills_h:"Skills",l_ar:"Arabic: native",l_en:"English: professional",l_fr:"French: basic",
+cert_h:"Certificates",st_done:"Completed",verify:"Verify certificate →",
+contact_h:"Get in touch",f_name:"Name",f_email:"Email",f_msg:"Message",f_send:"Send message",
+ok:"Your message was sent. I'll reply soon.",err:"Couldn't send. Try again or email me directly.",th:{light:"Dark",dark:"Light"}}};
+const root=document.documentElement,$=id=>document.getElementById(id);
+let lang="ar",theme="light";
+try{lang=localStorage.getItem("lang")||"ar";theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}
+const nm=v=>typeof v==="string"?v:v[lang];
+function skills(){
+  $("skGrid").innerHTML=SK.map(g=>`<div class="card rv in"><h3>${nm(g.g)}</h3>${g.s.map(([n,l])=>`<div class="sk"><div class="sk-top"><span>${nm(n)}</span><small>${L[l][lang]}</small></div><div class="track"><div class="fill" data-w="${L[l].w}"></div></div></div>`).join("")}</div>`).join("");
+  document.querySelectorAll(".fill").forEach(f=>fillIO.observe(f));
+}
+function apply(){
+  const t=T[lang];root.lang=lang;root.dir=lang==="ar"?"rtl":"ltr";root.dataset.theme=theme;
+  document.querySelectorAll("[data-i]").forEach(e=>{const v=t[e.dataset.i];if(typeof v==="string")e.textContent=v});
+  $("themeBtn").textContent=t.th[theme];$("langBtn").textContent=lang==="ar"?"EN":"عربي";$("sendBtn").textContent=t.f_send;
+  document.title=lang==="ar"?"أيوب دبّي | مهندس ذكاء اصطناعي ومحلل بيانات":"Ayoub Dobbi | AI Engineer & Data Analyst";
+  skills();
+}
+const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+$("langBtn").onclick=()=>{lang=lang==="ar"?"en":"ar";save("lang",lang);apply()};
+$("themeBtn").onclick=()=>{theme=theme==="light"?"dark":"light";save("theme",theme);apply()};
+$("yr").textContent=new Date().getFullYear();
+$("form").addEventListener("submit",async e=>{e.preventDefault();const f=e.target,m=$("formMsg");
+  try{const r=await fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}});if(r.ok){m.textContent=T[lang].ok;f.reset()}else throw 0}catch(x){m.textContent=T[lang].err}});
+const fillIO=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.style.width=x.target.dataset.w+"%";fillIO.unobserve(x.target)}}),{threshold:.4});
+const rvIO=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");rvIO.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(e=>rvIO.observe(e));
+const links=[...document.querySelectorAll("nav a")];
+const navIO=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+x.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("main section[id]").forEach(s=>navIO.observe(s));
+addEventListener("scroll",()=>{const h=root.scrollHeight-innerHeight;$("prog").style.width=(h>0?scrollY/h*100:0)+"%"},{passive:true});
+apply();
+</script>
+</body>
+</html>
